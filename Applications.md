@@ -1,0 +1,3 @@
+## Interest rate derivatives portfolios
+
+Principal component analysis can be directly applied to the risk management of interest rate derivatives portfolios.[30] Trading multiple swap instruments which are usually a function of 30-500 other market quotable swap instruments is sought to be reduced to usually 3 or 4 principal components, representing the path of interest rates on a macro basis. Converting risks to be represented as those to factor loadings (or multipliers) provides assessments and understanding beyond that available to simply collectively viewing risks to individual 30-500 buckets
