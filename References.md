@@ -9,6 +9,8 @@
 9. [Practical Guide to Principal Component Analysis (PCA) in R & Python](https://www.analyticsvidhya.com/blog/2016/03/practical-guide-principal-component-analysis-python/)
 10. [Rasmus Bro, Age K. Smilde. Principal component analysis. University of Copenhagen, February 2014](http://pubs.rsc.org/-/content/articlehtml/2014/ay/c3ay41907j)
 11. J H M Darbyshire. [The Pricing and Hedging of Interest Rate Derivatives: A Practical Guide to Swaps.](http://www.tradinginterestrates.com/) In 2016, ISBN 978-0995455511
+12. Brenner, N., Bialek, W., & de Ruyter van Steveninck, R.R. (2000).
+13. Jirsa, Victor; Friedrich, R; Haken, Herman; Kelso, Scott (1994). A theoretical model of phase transitions in the human brain. Biological Cybernetics. 71 (1): 27–35. 
 
 **Landmarks in the field.**
 
