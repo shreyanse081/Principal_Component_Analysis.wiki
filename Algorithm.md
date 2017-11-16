@@ -15,7 +15,7 @@ About the number of PCs, there is a maximum, and that is the least of _n or p (m
 
 We want the structure part to have a high percentage of explained variance and the noise to be collected in _E_. For this to happen, as best as possible, we need to ﬁnd an optimum number of PCs. This can be a non-trivial task. Because we don’t want to be removing information about our data set, but still there is great advantage in the separation of the structure and the noise. To search for the optimum number of PCs, we use the E-matrix.
 
-![](https://github.com/shreyanse081/Principal_Component_Analysis/blob/master/Untitled%20Diagram.png)
+![](https://github.com/shreyanse081/Principal_Component_Analysis/blob/master/resources/Collection%20of%20scores%20and%20Loading.png)
 
 ### **3. Scores: T**
 
