@@ -42,6 +42,6 @@ This is what we use to ¯nd the optimum number of PCs. We can plot the change in
 
 The size of E is expressed in terms of squared variance. This is by proper statistical fashion, because E is an error term. So, there will be summation of squares of the elements in the E-matrix. This can be done either along the rows of the E-matrix, which will give us object residuals, or down along columns, which will give us variable residuals. Let us take a look at object residuals. For each row we will get a sum e<sup>2</sup><sub>i</sub> for object i. We will be looking at the total residual variance, for all the objects simultaneously. Though we could have been looking at the residual variance for each object or variable, but this we would only do in special cases (i.e. with outliers. Note: The PCA module must be modified to return such results). We get a measure of the distance between the objects in variable space and the representation of the objects in PC-space by this formula:
 
-e<sup>2</sup><sub>tot</sub> = Summation<sup>n</sup><sub>i=1</sub>(e<sup>2</sup><sub>i</sub>)
+e<sup>2</sup><sub>tot</sub> = &#8721;<sup>n</sup><sub>i=1</sub>(e<sup>2</sup><sub>i</sub>)
 
 The smaller these distances are, the closer the PC model representation of the objects is to the original objects. This sum will be decreasing as the number of PCs increase (e<sup>2</sup><sub>tot0</sub> > e<sup>2</sup><sub>tot1</sub>).
