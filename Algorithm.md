@@ -2,12 +2,14 @@ The Algorithm Contains 5 main steps, and they are as follows:
 ### **1. Preprocessing:**
 The preprocessing part can make the diﬀerence between a useful model and no model at all. One term for preprocessing is called autoscaling, which is the combination of mean centering and standardization. Standardization is one type of scaling where each value is scaled by 1/STD. In our data set we know that all the scores lies between 1 and 9, so scaling will not be necessary. In other cases attributes/variables can have scores where there is natural to have other values than just 1-9 (i.e. any other type: age, length, volume, time, newton, etc.), in these cases we probably need to do a standardization. 
 
-We mean center each attribute vector _X<sub>i</sub>_ by this formula: _X<sub>ij</sub>=X<sub>ij</sub>-X'<sub>ij</sub>_
+We mean center each attribute vector _X<sub>i</sub>_ by this formula: 
+
+#### _X<sub>ij</sub>=X<sub>ij</sub>-X'<sub>ij</sub>_
 
 ### **2. PC Model:**
 The method involves decomposing a data matrix _X_ into a structure part and a noise part. The PC model is the matrix product _TP<sup>T</sup>_ (the Structure):
 
-_X = TP<sup>T</sup> + E = Structure + Noise_
+#### _X = TP<sup>T</sup> + E = Structure + Noise_
 
 In ﬁgure 1 (on next page) we can see how scores and loadings form the _TP_ (Structure) part of the equation. This summation will get us back to _X_, but what we are interested in is each of the scores and loadings which are collected in _(TP<sup>T</sup>)_. We assume that _X_ can be split into the sum of the matrix product _TP<sup>T</sup>_ and the residual matrix _E_. And wish to use _T_ and _P_ instead of _X_. 
 
@@ -36,12 +38,12 @@ The evaluation of E is always relative to the average object of X (in variable s
 
 As we calculate more PCs, the residual variance will change. We start off with a E<sub>0</sub> with a residual variance of 100% and an explained variance of 0% (in the model). Actually, at this stage we don't have the TP<sup>T</sup> term, yet. TP<sup>T</sup> equals to 0. The other way around, when we have a full model, E equals to 0 and we have 100% explained variance (but also with all the noise). Throughout the calculation of PCs:
 
-_ExplainedVariance + ResidualVariance = 100%_
+#### _ExplainedVariance + ResidualVariance = 100%_
 
-This is what we use to ¯nd the optimum number of PCs. We can plot the change in residual variance, as the number of PCs increase. And, by human interpretation, select the best number.
+This is what we use to find the optimum number of PCs. We can plot the change in residual variance, as the number of PCs increase. And, by human interpretation, select the best number.
 
 The size of E is expressed in terms of squared variance. This is by proper statistical fashion, because E is an error term. So, there will be summation of squares of the elements in the E-matrix. This can be done either along the rows of the E-matrix, which will give us object residuals, or down along columns, which will give us variable residuals. Let us take a look at object residuals. For each row we will get a sum e<sup>2</sup><sub>i</sub> for object i. We will be looking at the total residual variance, for all the objects simultaneously. Though we could have been looking at the residual variance for each object or variable, but this we would only do in special cases (i.e. with outliers. Note: The PCA module must be modified to return such results). We get a measure of the distance between the objects in variable space and the representation of the objects in PC-space by this formula:
 
-e<sup>2</sup><sub>tot</sub> = &#8721;<sup>n</sup><sub>i=1</sub>(e<sup>2</sup><sub>i</sub>)
+#### _e<sup>2</sup><sub>tot</sub> = &#8721;<sup><sup>n</sup></sup><sub><sub>i=1,/sub></sub>(e<sup>2</sup><sub>i</sub>)_
 
 The smaller these distances are, the closer the PC model representation of the objects is to the original objects. This sum will be decreasing as the number of PCs increase (e<sup>2</sup><sub>tot0</sub> > e<sup>2</sup><sub>tot1</sub>).
