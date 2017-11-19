@@ -4,4 +4,5 @@
 ####  [Algorithm](https://github.com/shreyanse081/Principal_Component_Analysis/wiki/Algorithm)
 ####  [Example](https://github.com/shreyanse081/Principal_Component_Analysis/wiki/Example)
 ####  [Application](https://github.com/shreyanse081/Principal_Component_Analysis/wiki/Applications)
+####  [Video Tutorials](https://github.com/shreyanse081/Principal_Component_Analysis/wiki/Video-Tutorials)
 ####  [Reference](https://github.com/shreyanse081/Principal_Component_Analysis/wiki/References)
